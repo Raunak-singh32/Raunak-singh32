@@ -1,6 +1,26 @@
-# 💫 About Me:
-🔭 I’m currently working on AI-powered Resume Analyzer and Full-Stack Rental platfrom Web Development projects<br><br>🤝 I’m looking to collaborate on AI, Full-Stack Development, Open Source, and System Design projects<br><br>🫡 I’m looking for help with Advanced Backend Development, Cloud Deployment, and Scalable System Architecture<br><br>🌱 I’m currently learning Data Structures & Algorithms, System Design, Java, MERN Stack, and AI Integration<br><br>💬 Ask me about DSA, Java, Web Development, Git/GitHub, Competitive Programming, and Project Building<br><br>⚡ Fun fact: I'm a National-Level Karate Champion, a Competitive Swimmer, and can bench press 120kg , Deadlift 180kg and Squats 155kg while pursuing B.Tech in Information Technology.
+# 💫 About Me
 
+🚀 Final-year B.Tech Information Technology student (2027) passionate about building **AI-powered applications, intelligent systems, and scalable backend architectures**.
+
+🔭 **Currently working:** Leading backend development at Accesco, building a delivery-partner application and exploring AI-powered solutions.
+
+🤖 **AI & GenAI:** Built an agentic AI commerce application with Gemini function calling, an AI Resume Analyzer, an LLM-based job-matching pipeline, and ML-powered prediction services.
+
+👨‍💻 **Industry Experience:** Backend Lead at Accesco (leading a 4-member team) | Former Web Development Intern at Central Coalfields Limited (CCL).
+
+🏗️ **What I enjoy building:** AI Agents, LLM Applications, REST APIs, Full-Stack Platforms, Data Analytics Systems, and Scalable Backend Services.
+
+🌱 **Currently exploring:** Advanced Backend Engineering, System Design, RAG, Vector Databases, Cloud Infrastructure, and AI Agent Architectures.
+
+🤝 **Open to collaborating on:** Generative AI, AI Agents, Backend Engineering, Full-Stack Development, and Open Source projects.
+
+💬 **Ask me about:** Python, Java, DSA, SQL, PostgreSQL, MongoDB, FastAPI, Node.js, System Design, and AI Integration.
+
+🏆 **Achievements:** Infosys Global Hackathon 2025 Regional Finalist (Top 10 among 1,000+ teams).
+
+⚡ **Beyond Tech:** National-Level Karate Champion, Competitive Swimmer, and a fitness enthusiast.
+
+🎯 **My goal:** Build technology that solves meaningful real-world problems and creates an impact beyond just writing code.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/raunaksingh_32) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:2005sraunak1@mail.com) 
